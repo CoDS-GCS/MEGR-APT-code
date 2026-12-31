@@ -1,7 +1,12 @@
-# MEGR-APT
-This is the code for the paper "MEGR-APT: A Memory-Efficient APT Hunting System Based on Attack Representation Learning".  
-MEGR-APT is a scalable APT hunting system to discover suspicious subgraphs matching an attack scenario (query graph) published in Cyber Threat Intelligence (CTI) reports.
-MEGR-APT hunts APTs in a twofold process: (i) memory-efficient suspicious subgraphs extraction, and (ii) fast subgraph matching based on graph neural network (GNN) and attack representation learning. 
+# MEGR-APT: Memory-Efficient APT Hunting
+
+MEGR-APT hunts advanced persistent threats (APTs) in system audit logs. It searches for subgraphs that match an attack scenario published in a cyber threat intelligence report. It extracts the suspicious subgraphs from a graph database and matches them with a graph neural network (GNN).
+
+**Paper:** [MEGR-APT: A Memory-Efficient APT Hunting System Based on Attack Representation Learning](https://ieeexplore.ieee.org/document/10517754), IEEE Transactions on Information Forensics and Security 19, 2024.
+
+**Main result:** An order of magnitude less memory than state-of-the-art systems, with comparable time and accuracy. The evaluation uses DARPA TC3, OpTC and a real enterprise dataset.
+
+[Installation](#installation) | [Architecture](#megr-apt-system-architecture) | [Hunting pipeline](#megr-apt-hunting-pipeline) | [Citation](#citation)
 
 ## Repository Roadmap
 The input to the system are kernel audit logs in a structured database, Postgres, and attack query graphs in Json format.
